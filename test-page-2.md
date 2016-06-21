@@ -1,1 +1,1 @@
-[test](http://www.nu.nl)
+[test](home)
