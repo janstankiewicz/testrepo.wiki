@@ -1,1 +1,1 @@
-[test](www.nu.nl)
+[test](http://www.nu.nl)
